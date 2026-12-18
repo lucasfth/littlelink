@@ -38,7 +38,7 @@ class RedirectTests(unittest.TestCase):
                                 'Canonical must point to the real destination')
                 self.assertTrue(any(tag == 'a' and attrs.get('href') == destination
                                     for tag, attrs in tags), 'Missing clickable fallback')
-        self.assertEqual(redirects, 12, 'All existing redirect aliases must be checked')
+        self.assertEqual(redirects, 13, 'All existing redirect aliases must be checked')
 
 
 if __name__ == '__main__':
